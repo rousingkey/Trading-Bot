@@ -1,0 +1,1 @@
+This project is a Python-based automated trading bot that identifies the top 10 best-performing stocks and executes trades based on technical indicators. It is designed for educational and testing purposes and can be run locally with simple setup steps.
